@@ -1,0 +1,18 @@
+# Virtual Environment
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs and artifacts
+logs/
+artifacts/
+
+# DVC cache
+.dvc/cache/
