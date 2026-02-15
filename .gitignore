@@ -1,4 +1,6 @@
+# ==============================
 # Virtual Environment
+# ==============================
 Lib/
 Scripts/
 Include/
@@ -6,13 +8,24 @@ pyvenv.cfg
 venv/
 .env
 
-# Python cache
+# ==============================
+# Python Cache
+# ==============================
 __pycache__/
 *.pyc
 
-# Logs and artifacts
+# ==============================
+# Logs
+# ==============================
 logs/
-artifacts/
 
-# DVC cache
+# ==============================
+# Artifacts (Ignore data, not DVC files)
+# ==============================
+artifacts/*
+!artifacts/*.dvc
+
+# ==============================
+# DVC Cache
+# ==============================
 .dvc/cache/
